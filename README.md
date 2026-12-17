@@ -6,7 +6,7 @@
 
 ----------------------------------------------------------
 
-These are the scripts for the synteny analysis (Figure 3 and Table 2). Everything else in the paper was run with published software, see the Methods.
+Scripts for the synteny analysis (Figure 3).
 
 We compared *E. europaea* with two other geckos:
 
@@ -16,11 +16,11 @@ We compared *E. europaea* with two other geckos:
 | *Teratoscincus roborowskii* | GCA_051473905.1 | 18 | whole genome alignment (minimap2) |
 | *Heteronotia binoei* | GCF_032191835.1 | 21 | gene order (DIAMOND and MCScanX) |
 
-*T. roborowskii* doesn't have an annotation, so it was aligned at the DNA level. *H. binoei* is more distantly related, so we used the proteins.
+*T. roborowskii* doesn't have an annotation, so it was aligned at the DNA level. *H. binoei* is more distantly related, so used the proteins.
 
 ### Data
 
-Download the three assemblies from [NCBI Datasets](https://www.ncbi.nlm.nih.gov/datasets/genome/) and put each one in `data/<accession>`:
+Download the three assemblies::
 
 | Folder | Files needed |
 | ------------- | ------------- |
@@ -30,7 +30,7 @@ Download the three assemblies from [NCBI Datasets](https://www.ncbi.nlm.nih.gov/
 
 ### Scripts
 
-Run them in order. The shell scripts use `MASTER=<dir>/Euleptes-genome-synteny`, and the python scripts are run from the main folder (e.g. `python3 scripts/02_paf_to_links.py`). Big files go in `work`.
+The shell scripts use `MASTER=<dir>/Euleptes-genome-synteny`, and the python scripts are run from the main folder (e.g. `python3 scripts/02_paf_to_links.py`). Big files go in `work`.
 
 | Script | What it does |
 | ------------- | ------------- |
@@ -44,7 +44,7 @@ Run them in order. The shell scripts use `MASTER=<dir>/Euleptes-genome-synteny`,
 | `08_colour_links.py` | colours the links by *E. europaea* chromosome |
 | `09_fig3.sh` | Figure 3 (uses `fig3.conf` and `fig3_labels.py`) |
 
-The scripts were tidied up for this repo, and checked to give the same blocks, table and figure as in the paper.
+NB: The scripts were tidied up for this repo
 
 ### Results
 
