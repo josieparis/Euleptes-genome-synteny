@@ -1,0 +1,9 @@
+# genomes and big files (download from NCBI, see README)
+data/
+work/
+# figure files made by 08 and 09
+results/*.colour.link
+results/figure3*
+# OS / Python
+.DS_Store
+__pycache__/
